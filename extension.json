@@ -1,0 +1,19 @@
+{
+  "id": "openrouter",
+  "name": "OpenRouter",
+  "version": "0.1.0",
+  "apiVersion": "1",
+  "type": "llm-provider",
+  "entrypoint": "dist/index.js",
+  "author": "Natively community",
+  "homepage": "https://github.com/Natively-AI-assistant/natively-openrouter",
+  "engines": { "natively": ">=3.3.1" },
+  "permissions": ["network.remote"],
+  "allowedHosts": ["openrouter.ai"],
+  "models": [],
+  "config": {
+    "baseUrl": "https://openrouter.ai/api/v1",
+    "apiKey": "",
+    "models": ["openai/gpt-4o-mini"]
+  }
+}
